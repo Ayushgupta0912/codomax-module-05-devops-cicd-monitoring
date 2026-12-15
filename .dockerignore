@@ -1,0 +1,10 @@
+.git
+.github
+node_modules
+.env
+.env.*
+coverage
+evidence
+lab-notes
+*.log
+README.md
